@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Smart DB runs over plain HTTP on a home network. Android has refused
+  cleartext by default since Android 9, so it has to be allowed here or every
+  request fails with ERR_CLEARTEXT_NOT_PERMITTED and the app shows a blank page.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

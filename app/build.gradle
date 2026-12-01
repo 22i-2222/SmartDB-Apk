@@ -1,0 +1,31 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.smartdb.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.smartdb.app"
+        minSdk 26          // Android 8.0, 2017
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// No dependencies on purpose. Everything this app uses is in the Android
+// framework itself, so the build cannot fail on a library that moved.
+dependencies { }
